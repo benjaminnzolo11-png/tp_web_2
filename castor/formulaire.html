@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription Élève</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function afficherClasses() {
+      const niveau = document.getElementById("niveau").value;
+      const classe = document.getElementById("classe");
+      classe.innerHTML = ""; // vider les options
+
+      if (niveau === "primaire") {
+        ["1ère", "2ème", "3ème", "4ème", "5ème", "6ème"].forEach(opt => {
+          let option = document.createElement("option");
+          option.value = opt;
+          option.text = opt;
+          classe.add(option);
+        });
+      } else if (niveau === "base") {
+        ["7ème", "8ème"].forEach(opt => {
+          let option = document.createElement("option");
+          option.value = opt;
+          option.text = opt;
+          classe.add(option);
+        });
+      } else if (niveau === "humanite") {
+        ["1ère", "2ème", "3ème", "4ème"].forEach(opt => {
+          let option = document.createElement("option");
+          option.value = opt;
+          option.text = opt;
+          classe.add(option);
+        });
+      }
+    }
+  </script>
+</head>
+<header>
+        <div class="bande_logo">
+            <div class="logo">
+            </div>
+            <div class="nom_ecole">
+                <p>Castor School une première en matière éducative le number one en RDC</p>
+            </div>
+        </div>
+        <div class="navigation">
+            <nav>
+                <a href="index.html">Accueil</a>
+                <a href="formulaire.html">Inscription</a>
+                <a href="apropos.html">A propos</a>
+            </nav>
+        </div>
+    </header>
+<body>
+<body>
+    <div class="tForm">
+        <h1 class="hero">Formulaire d'inscription</h1>
+    </div>
+  <form action="formulairex.php" method="POST">
+    <h2>Élève</h2>
+    <label>Nom :</label>
+    <input type="text" name="nom" required>
+
+    <label>Post-Nom :</label>
+    <input type="text" name="postnom" required>
+
+    <label>Prénom :</label>
+    <input type="text" name="prenom" required>
+
+    <label>Lieu :</label>
+    <input type="text" name="lieu" required>
+
+    <label>Date de naissance :</label>
+    <input type="date" name="date_naissance" required>
+
+    <label>Adresse :</label>
+    <input type="text" name="adresse" required>
+
+    <label>Nationalité :</label>
+    <input type="text" name="nationalite" required>
+
+    <label>École de provenance :</label>
+    <input type="text" name="ecole_provenance">
+
+    <label>Niveau scolaire :</label>
+    <select id="niveau" name="niveau" onchange="afficherClasses()" required>
+      <option value="">--Choisir--</option>
+      <option value="primaire">Primaire</option>
+      <option value="base">Éducation de Base</option>
+      <option value="humanite">Humanité</option>
+    </select>
+
+    <label>Classe désirée :</label>
+    <select id="classe" name="classe" required></select>
+
+    <h2>Parent</h2>
+    <label>Nom du père :</label>
+    <input type="text" name="nom_pere" required>
+
+    <label>Profession du père :</label>
+    <input type="text" name="profession_pere" required>
+
+    <label>Téléphone du père :</label>
+    <input type="tel" name="tel_pere" required>
+
+    <label>Nom de la mère :</label>
+    <input type="text" name="nom_mere" required>
+
+    <label>Profession de la mère :</label>
+    <input type="text" name="profession_mere" required>
+
+    <label>Téléphone de la mère :</label>
+    <input type="tel" name="tel_mere" required>
+
+    <h2>Tuteur</h2>
+    <label>Nom complet :</label>
+    <input type="text" name="nom_tuteur" required>
+
+    <label>Profession :</label>
+    <input type="text" name="profession_tuteur" required>
+
+    <label>Téléphone :</label>
+    <input type="tel" name="tel_tuteur" required>
+
+    <label>Adresse :</label>
+    <input type="text" name="adresse_tuteur" required>
+
+    <button type="submit">S'inscrire</button>
+  </form>
+</body>
+</html>

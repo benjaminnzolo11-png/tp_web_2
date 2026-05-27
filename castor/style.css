@@ -1,0 +1,258 @@
+body {
+    margin: 0;
+    background: linear-gradient(rgb(199, 197, 172),rgb(212, 193, 193));  
+}
+p {
+    font-size: 14pt;
+}
+.bande_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    background: linear-gradient(white,rgb(212, 193, 193));
+    gap: 10px;
+    mix-blend-mode: multiply;
+}
+.logo {
+    background: url(img/castor_logo.jpg) center / cover no-repeat; 
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+}
+.nom_ecole {
+    border-left: 3px solid black;
+    padding-left: 10px;
+    text-align: center;
+}
+.navigation {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background: linear-gradient(to right,#0000007e,#000000);
+    text-align: center;
+}
+.navigation nav a {
+    margin: 20px;
+    padding: 5px;
+    border: 1px solid;
+    border-radius: 20px;
+    text-decoration: none;
+    color: rgb(207, 203, 198);
+
+}
+.page {
+    display: grid;
+    grid-template-rows: 300px;
+    gap :20px;
+}
+.presentation {
+    position: relative;
+    display: flex;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    /* border: 1px solid; */
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background: url(img/accuei.jpg) center / cover no-repeat;
+    overflow: hidden;
+}
+.presentation::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background-color:rgba(189, 152, 85,0.6);
+    z-index: 1;
+}
+.log {
+    background: url(img/castor_logo.jpg) center / cover no-repeat;
+    width: 150px;
+    height: 150px;
+    margin: 20px;
+    z-index: 2;
+    mix-blend-mode: multiply;
+}
+.compte {
+    position: relative;
+    width: 400px;
+    top: 0;
+    color: black;
+    z-index: 2;
+}
+.compte h1 {
+    font-size: 30pt;
+}
+.contenu1 {
+    position: relative;
+    flex-direction: column;
+    /* border: 1px solid; */
+    margin-top: 20px;
+    margin-left: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(250, 250, 250, 0.418);
+}
+.contenu2 {
+    position: relative;
+    flex-direction: column;
+    /* border: 1px solid; */
+    margin-top: 20px;
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(250, 250, 250, 0.418);
+}
+.img_inscription {
+    background: url(img/img_formulaire.jpg) center / cover no-repeat;
+    width: 200px;
+    height: 200px;
+    mix-blend-mode: multiply;
+    margin-left: 15%;
+}
+
+.lien {
+    position: relative;
+    text-decoration: none;
+    background-color: #ac9553;
+    color: rgba(8, 8, 7, 0.6);
+    border: 2px solid black;
+    padding: 15px;
+    border-radius: 25px;
+    left: 100%;
+    top: 40%;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 30px auto;
+  max-width: 90%;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+thead {
+  background: rgb(210, 215, 150);
+  color: #fff;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+  transition: background 0.2s;
+}
+
+tbody tr:hover {
+  background: #f1f7ff;
+}
+
+tbody td {
+  padding: 12px;
+  font-size: 14px;
+}
+
+
+
+
+.tForm h1
+{
+  text-align: center;
+  font-size: 50px;
+}
+
+/* Formulaire */
+form {
+  background: #fff;
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 12px;
+  max-width: 700px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+form h2 {
+  margin-top: 30px;
+  color: #444;
+  border-left: 4px solid rgb(201, 188, 43);
+  padding-left: 8px;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+}
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+input:focus, select:focus {
+  border-color: #88a3c1;
+  outline: none;
+  box-shadow: 0 0 6px rgba(0,123,255,0.3);
+}
+
+/* Boutons uniformes */
+button, .btn {
+  position: relative;
+
+  display: inline-block;
+  padding: 12px 200px;
+  margin-top: 25px;
+  margin-left: 20%;
+  margin-right: 50%;
+  background: rgb(212, 193, 193);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+button:hover, .btn:hover {
+  background: #b69b4c;
+  transform: translateY(-2px);
+}
+.apropos
+{
+  margin: 33%; 
+  margin-top: 10%;
+}
+
+.apropos li 
+{
+  font-size: 20px;
+  padding: 1%;
+  font-weight: bold;
+}
+
+.apropos p 
+{
+    font-size: larger;  
+}
+
+footer {
+    background: linear-gradient(to right,#0000007e,#000000);
+    margin-top: 20px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
